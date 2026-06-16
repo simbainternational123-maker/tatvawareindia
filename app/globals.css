@@ -1,0 +1,85 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --font-inter: "Inter", system-ui, sans-serif;
+    --font-poppins: "Poppins", system-ui, sans-serif;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  body {
+    @apply bg-white text-gray-900;
+  }
+
+  * {
+    @apply border-gray-200;
+  }
+}
+
+@layer components {
+  .container-custom {
+    @apply mx-auto max-w-7xl px-4 sm:px-6 lg:px-8;
+  }
+
+  .section-padding {
+    @apply py-16 lg:py-24;
+  }
+
+  .section-title {
+    @apply text-3xl font-bold tracking-tight text-gray-900 sm:text-4xl;
+    font-family: var(--font-poppins);
+  }
+
+  .section-subtitle {
+    @apply mt-4 text-lg text-gray-600 max-w-3xl;
+  }
+
+  .gradient-brand {
+    @apply bg-gradient-to-br from-brand-600 to-brand-800;
+  }
+
+  .gradient-hero {
+    background: linear-gradient(135deg, #052e16 0%, #166534 40%, #15803d 100%);
+  }
+
+  .card-hover {
+    @apply transition-all duration-300 hover:-translate-y-1 hover:shadow-lg;
+  }
+
+  /* TipTap editor prose */
+  .ProseMirror {
+    @apply min-h-[200px] p-4 outline-none;
+  }
+
+  .ProseMirror p { @apply mb-3; }
+  .ProseMirror h1 { @apply text-3xl font-bold mb-4; }
+  .ProseMirror h2 { @apply text-2xl font-bold mb-3; }
+  .ProseMirror h3 { @apply text-xl font-bold mb-2; }
+  .ProseMirror ul { @apply list-disc pl-6 mb-3 space-y-1; }
+  .ProseMirror ol { @apply list-decimal pl-6 mb-3 space-y-1; }
+  .ProseMirror blockquote { @apply border-l-4 border-brand-500 pl-4 italic text-gray-600 my-4; }
+  .ProseMirror strong { @apply font-bold; }
+  .ProseMirror em { @apply italic; }
+  .ProseMirror a { @apply text-brand-600 underline; }
+  .ProseMirror code { @apply bg-gray-100 px-1 py-0.5 rounded text-sm font-mono; }
+  .ProseMirror pre { @apply bg-gray-900 text-gray-100 p-4 rounded-lg my-4 overflow-x-auto; }
+  .ProseMirror img { @apply max-w-full rounded-lg my-4; }
+
+  /* Scrollbar */
+  ::-webkit-scrollbar { @apply w-2; }
+  ::-webkit-scrollbar-track { @apply bg-gray-100; }
+  ::-webkit-scrollbar-thumb { @apply bg-gray-300 rounded-full; }
+  ::-webkit-scrollbar-thumb:hover { @apply bg-gray-400; }
+}
+
+@layer utilities {
+  .text-balance { text-wrap: balance; }
+  .animate-fade-in { animation: fadeIn 0.5s ease-in-out; }
+  .animate-slide-up { animation: slideUp 0.4s ease-out; }
+}
