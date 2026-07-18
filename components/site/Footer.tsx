@@ -118,14 +118,9 @@ export function Footer() {
               <li className="flex items-center gap-3">
                 <Phone size={16} className="flex-shrink-0 text-brand-500" />
                 <div className="text-sm text-gray-400">
-                  <a href="tel:01204257808" className="block hover:text-brand-400 transition-colors">
-                    0120-4257808
-                  </a>
-                  <a href="tel:+919267984500" className="block hover:text-brand-400 transition-colors">
-                    +91-9267984500
-                  </a>
-                  <a href="tel:+919810421135" className="block hover:text-brand-400 transition-colors">
-                    +91-9810421135
+                  
+                  <a href="tel:+919958032869" className="block hover:text-brand-400 transition-colors">
+                    +91 9958032869
                   </a>
                 </div>
               </li>

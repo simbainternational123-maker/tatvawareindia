@@ -3,7 +3,7 @@
 import { SiWhatsapp } from 'react-icons/si';
 
 export function WhatsAppButton() {
-  const number = process.env.NEXT_PUBLIC_WHATSAPP_NUMBER ?? "919267984500";
+  const number = process.env.NEXT_PUBLIC_WHATSAPP_NUMBER ?? "9958032869";
   const message = encodeURIComponent(
     "Hello! I'd like to inquire about your eco-friendly packaging products."
   );

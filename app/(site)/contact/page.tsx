@@ -18,8 +18,8 @@ const contactInfo = [
   {
     icon: Phone,
     title: "Phone Numbers",
-    lines: ["0120-4257808", "+91-9267984500", "+91-9810421135"],
-    href: "tel:+919267984500",
+    lines: ["+91-9958032869"],
+    href: "tel:+919958032869",
   },
   {
     icon: Mail,

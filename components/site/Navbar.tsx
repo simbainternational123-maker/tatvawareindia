@@ -76,10 +76,10 @@ export function Navbar() {
       <div className="hidden bg-brand-700 text-white lg:block">
         <div className="container-custom flex items-center justify-end gap-6 py-1.5 text-sm">
           <a
-            href="tel:01204257808"
+            href="tel:+919958032869"
             className="flex items-center gap-1.5 hover:text-brand-200 transition-colors"
           >
-            <Phone size={13} /> 0120-4257808
+            <Phone size={13} /> +91 9958032869
           </a>
           <a
             href="mailto:marketing@tatvaware.com"
