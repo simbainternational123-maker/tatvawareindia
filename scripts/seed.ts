@@ -3,6 +3,7 @@
  * Run: npm run seed
  *
  * Requires MONGODB_URI in .env.local
+ * *
  */
 
 import mongoose from "mongoose";
